@@ -34,6 +34,7 @@ public class LoginPage extends BasePage {
     }
 
     public MainPage login(String username, String password) {
+
         enterUsername(username);
         enterPassword(password);
 

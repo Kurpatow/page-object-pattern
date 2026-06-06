@@ -35,7 +35,6 @@ public class BasePage {
     public CartPage openCart() {
 
         waitVisible(cartButton).click();
-
         return new CartPage(driver);
     }
 }

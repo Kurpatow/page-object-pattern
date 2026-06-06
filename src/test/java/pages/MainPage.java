@@ -13,9 +13,7 @@ public class MainPage extends BasePage {
     private final By products =
             By.className("inventory_item");
 
-    public MainPage(WebDriver driver) {
-        super(driver);
-    }
+    public MainPage(WebDriver driver) { super(driver); }
 
     public List<ProductCard> getProducts() {
 

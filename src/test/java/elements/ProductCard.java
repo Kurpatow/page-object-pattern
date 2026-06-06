@@ -16,9 +16,7 @@ public class ProductCard {
     private final By addToCartButton =
             By.tagName("button");
 
-    public ProductCard(WebElement root) {
-        this root = root;
-    }
+    public ProductCard(WebElement root) { this root = root; }
 
     public String getTitle() {
         return root.findElement(title).getText();
