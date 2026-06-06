@@ -7,14 +7,11 @@ public class ProductCard {
 
     private final WebElement root;
 
-    private final By title =
-            By.className("inventory_item_name");
+    private final By title = By.className("inventory_item_name");
 
-    private final By price =
-            By.className("inventory_item_price");
+    private final By price = By.className("inventory_item_price");
 
-    private final By addToCartButton =
-            By.tagName("button");
+    private final By addToCartButton = By.tagName("button");
 
     public ProductCard(WebElement root) {
         this.root = root;

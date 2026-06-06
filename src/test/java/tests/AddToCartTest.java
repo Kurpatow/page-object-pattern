@@ -33,7 +33,6 @@ public class AddToCartTest {
                     mainPage.getProductByTitle(productName);
 
             product.addToCart();
-
             CartPage cartPage = mainPage.openCart();
 
             Assertions.assertTrue(

@@ -27,8 +27,7 @@ public class BasePage {
 
     protected WebElement waitVisible(By locator) {
 
-        return wait.until(
-                ExpectedConditions
+        return wait.until(ExpectedConditions
                         .visibilityOfElementLocated(locator));
     }
 
